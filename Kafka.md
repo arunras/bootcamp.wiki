@@ -15,7 +15,7 @@ Data Directory : `dataDir=/usr/local/var/lib/zookeeper`
 
 Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
 
-### 3. Create Kafka Topics
+### 3. Create Topics
 `> kafka-topics --zookeeper 127.0.0.1:2181 --topic first_topic --create --partitions 3 --replication-factor 1`
 
 ### 4. List Topics
