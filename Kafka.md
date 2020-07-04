@@ -5,12 +5,16 @@ path: /usr/local/Cellar/kafka
 
 path: /usr/local/Cellar/zookeeper
 
+## Get Started
 ### 1. Start Zookeeper Server
 `> zookeeper-server-start /usr/local/etc/kafka/zookeeper.properties`
+
+Data Directory : `dataDir=/usr/local/var/lib/zookeeper`
 ### 2. Start Kafka Server
 `> kafka-server-start /usr/local/etc/kafka/server.properties`
-### 3. Data Directory
-`> dataDir=/usr/local/var/lib/zookeeper`
 
-`> log.dirs=/usr/local/var/lib/kafka-logs`
+Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
+
+### 3. Create Kafka Topics
+`> kafka-topics --zookeeper 127.0.0.1:2181 --topic first_topic --create --partitions 3 --replication-factor 1`
 
