@@ -20,3 +20,9 @@ Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
 
 ### 4. List Topics
 `> kafka-topics --zookeeper 127.0.0.1:2181 --list`
+
+### 5. Describe Topic
+`> kafka-topics --zookeeper 127.0.0.1:2181 --topic first_topic --describe`
+
+### 6. Delete Topic
+`> kafka-topics --zookeeper 127.0.0.1:2181 --topic first_topic --delete`
