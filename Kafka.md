@@ -29,3 +29,5 @@ Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
 `> kafka-topics --zookeeper 127.0.0.1:2181 --topic first_topic --delete`
 
 # Producer
+### 1. Produce Message
+`> kafka-console-producer --broker-list 127.0.0.1:9092 --topic first_topic`
