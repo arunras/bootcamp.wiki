@@ -1,11 +1,11 @@
-## Install Kafka
+# Install Kafka
 `> brew install kafka`
 
 path: /usr/local/Cellar/kafka
 
 path: /usr/local/Cellar/zookeeper
 
-## Get Started
+# Get Started
 ### 1. Start Zookeeper Server
 `> zookeeper-server-start /usr/local/etc/kafka/zookeeper.properties`
 
