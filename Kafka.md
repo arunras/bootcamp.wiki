@@ -5,7 +5,7 @@ path: /usr/local/Cellar/kafka
 
 path: /usr/local/Cellar/zookeeper
 
-# Get Started
+# Start Servers
 ### 1. Start Zookeeper Server
 `> zookeeper-server-start /usr/local/etc/kafka/zookeeper.properties`
 
@@ -15,14 +15,17 @@ Data Directory : `dataDir=/usr/local/var/lib/zookeeper`
 
 Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
 
-### 3. Create Topics
+# Topics
+### 1. Create Topics
 `> kafka-topics --zookeeper 127.0.0.1:2181 --topic first_topic --create --partitions 3 --replication-factor 1`
 
-### 4. List Topics
+### 2. List Topics
 `> kafka-topics --zookeeper 127.0.0.1:2181 --list`
 
-### 5. Describe Topic
+### 3. Describe Topic
 `> kafka-topics --zookeeper 127.0.0.1:2181 --topic first_topic --describe`
 
-### 6. Delete Topic
+### 4. Delete Topic
 `> kafka-topics --zookeeper 127.0.0.1:2181 --topic first_topic --delete`
+
+# Producer
