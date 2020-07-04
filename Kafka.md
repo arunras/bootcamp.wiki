@@ -42,4 +42,4 @@ Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
 `> kafka-topics --zookeeper 127.0.0.1:2181 --topic new_topic --describe`
 
 ### 5. Change Default Properties
-`> vi /usr/local/etc/kafka/server.properties
+`> vi /usr/local/etc/kafka/server.properties`
