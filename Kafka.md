@@ -31,3 +31,15 @@ Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
 # Producer
 ### 1. Produce Message
 `> kafka-console-producer --broker-list 127.0.0.1:9092 --topic first_topic`
+
+### 2. Set Property
+`> kafka-console-producer --broker-list 127.0.0.1:9092 --topic first_topic --producer-property acks=all`
+
+### 3. New Topic
+`> kafka-console-producer --broker-list 127.0.0.1:9092 --topic new_topic`
+
+### 4. Describe New Topic
+`> kafka-topics --zookeeper 127.0.0.1:2181 --topic new_topic --describe`
+
+### 5. Change Default Properties
+`> vi /usr/local/etc/kafka/server.properties
