@@ -1,5 +1,5 @@
 ## Install Kafka
-> brew install kafka
+`> brew install kafka`
 
 path: /usr/local/Cellar/kafka
 
