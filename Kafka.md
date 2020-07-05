@@ -49,14 +49,14 @@ Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
 `> kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic first_topic`
 ### 2. Consume Message From Beginning
 `> kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic first_topic --from-beginning`
-### 3. Consumeer Group
-`> kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic first_topic --group my_second_app`
-### 4. Consumeer Group From Beginning
-`> kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic first_topic --group my_second_app --from-beginning`
 
 # Consumer Groups
-### 1. List Consumer Groups
+### 1. Consumeer Group
+`> kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic first_topic --group my_second_app`
+### 2. Consumeer Group From Beginning
+`> kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic first_topic --group my_second_app --from-beginning`
+### 3. List Consumer Groups
 `> kafka-consumer-groups --bootstrap-server localhost:9092 --list`
-### 2. Describe Group
+### 4. Describe Group
 `> kafka-consumer-groups --bootstrap-server localhost:9092 --describe --group my_second_app`
 
