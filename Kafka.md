@@ -61,4 +61,5 @@ Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
 `> kafka-consumer-groups --bootstrap-server localhost:9092 --describe --group my_second_app`
 ### 5. Reset Offsets `to-earliest`
 `> kafka-consumer-groups --bootstrap-server localhost:9092 --group first-group --reset-offsets --to-earliest --execute --topic first_topic`
-
+### 6. Reset Offset `shift-by -2`
+`> kafka-consumer-groups --bootstrap-server localhost:9092 --group first-group --reset-offsets --shift-by -2 --execute --topic first_topic`
