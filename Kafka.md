@@ -43,3 +43,9 @@ Data Directory : `log.dirs=/usr/local/var/lib/kafka-logs`
 
 ### 5. Change Default Properties
 `> vi /usr/local/etc/kafka/server.properties`
+
+# Consumer
+### 1. Consume Stream Message
+`> kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic first_topic`
+### 2. Consume Message From Beginning
+`> kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic first_topic --from-beginning`
